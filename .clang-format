@@ -1,0 +1,3 @@
+BasedOnStyle: LLVM
+IndentPPDirectives: Leave
+ColumnLimit: 120
