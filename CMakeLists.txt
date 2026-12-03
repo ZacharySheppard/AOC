@@ -3,7 +3,7 @@ cmake_minimum_required(VERSION 3.25)
 project(AOC LANGUAGES CXX)
 
 set(AOC_YEAR "2026")
-set(AOC_DAY "01")
+set(AOC_DAY "02")
 set(INPUT_FILENAME "input.txt")
 
 add_executable(aoc "${AOC_YEAR}/${AOC_DAY}/main.cpp")
